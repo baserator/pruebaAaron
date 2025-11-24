@@ -1,0 +1,19 @@
+{
+  "name": "ai-playground",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "hello-world",
+    "express",
+    "web"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "Simple Express app that renders Hello world in the browser.",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
